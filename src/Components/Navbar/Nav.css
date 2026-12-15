@@ -1,13 +1,7 @@
-.active{
-    background: rgb(255, 255, 255);
-    color: black;
-}
-
-
 nav{
     display: flex;
     justify-content: space-between;
-    background-color: rgb(223, 127, 17);
+    background-color: var(--ink);
     align-items: center;
     padding: 0 10%;
 }
@@ -20,9 +14,8 @@ nav ul{
 nav ul li{
     font-size: 18px;
     list-style: none;
-    color: black;
+    color: var(--on-ink);
     text-decoration: none;
-
 }
 
 nav img{
@@ -32,26 +25,34 @@ nav img{
 
 nav ul li a{
     text-decoration: none;
-    padding: 10px 20px ;
+    padding: 10px 20px;
     border-radius: 10px;
-    color: rgb(255, 255, 255);
+    color: var(--on-ink);
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
+/* current page */
+.active{
+    background: var(--on-ink);
+    color: var(--ink);
+}
 
+nav ul li a:not(.active):hover{
+    background: rgba(247, 241, 232, 0.16);
+}
+
+/* contact button */
 .btn{
-    background: rgba(120, 66, 4, 0.956);
-    color: rgb(0, 0, 0);
+    background: var(--accent);
+    color: var(--on-ink);
     display: block;
-    margin: 0;
+    margin-left: 10px;
     padding: 0;
     height: 40px;
     align-content: center;
 }
 
 .btn:hover{
-    background: rgba(120, 66, 4, 0.956);
-}
+    background: var(--accent-hover);
 
-nav ul li a:not(.active):hover{
-     background: rgba(0, 148, 148, 0.527);
 }

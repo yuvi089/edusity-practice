@@ -9,9 +9,9 @@ const Nav = () => {
       <div>
       <ul>
         <li><NavLink to='/'>Home</NavLink></li>
-        <li><NavLink to='/program'>Program</NavLink></li>
-        <li><NavLink to='/about'>About Us</NavLink></li>
+        <li><NavLink to='/program'>Servives</NavLink></li>
         <li><NavLink to='/campus'>Campus</NavLink></li>
+        <li><NavLink to='/Works'>Works</NavLink></li>
         <li><NavLink to='/testimonials'>Testmonials</NavLink></li>
         <li className='btn'><Link to='/contact'>Contact</Link></li>
       </ul>

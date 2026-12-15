@@ -1,3 +1,16 @@
+:root{
+  /* ---------- colour scheme ---------- */
+  --cream: #FAF4EA;        /* page background        */
+  --cream-soft: #F2E8DA;   /* subtle panels          */
+  --ink: #12263A;          /* deep navy / nav, text  */
+  --ink-soft: #1D3A52;     /* hover on dark surfaces */
+  --accent: #C4573B;       /* terracotta buttons     */
+  --accent-hover: #A9452D;
+  --on-ink: #F7F1E8;       /* text on navy           */
+  --muted: #5C6B7A;        /* secondary text         */
+  --hero-overlay: rgba(255, 182, 98, 0.285); /* dark layer over the hero image */
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -5,12 +18,25 @@
   font-family: "Outfit", sans-serif;
 }
 
+
+
 .btn{
-    padding: 10px 15px;
-    font-size: 20px;
-    border-radius: 10px;
-    background-color: aqua;
+    background: var(--accent);
+    color: var(--on-ink);
     display: block;
+    margin-left: 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    height: 40px;
+    font-size: 20px;
+    align-content: center;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn:hover{
+    background: var(--accent-hover);
 }
 
 
