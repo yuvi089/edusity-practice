@@ -1,0 +1,57 @@
+.active{
+    background: rgb(255, 255, 255);
+    color: black;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(223, 127, 17);
+    align-items: center;
+    padding: 0 10%;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+}
+
+nav ul li{
+    font-size: 18px;
+    list-style: none;
+    color: black;
+    text-decoration: none;
+
+}
+
+nav img{
+    width: 200px;
+    height: auto;
+}
+
+nav ul li a{
+    text-decoration: none;
+    padding: 10px 20px ;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+}
+
+
+.btn{
+    background: rgba(120, 66, 4, 0.956);
+    color: rgb(0, 0, 0);
+    display: block;
+    margin: 0;
+    padding: 0;
+    height: 40px;
+    align-content: center;
+}
+
+.btn:hover{
+    background: rgba(120, 66, 4, 0.956);
+}
+
+nav ul li a:not(.active):hover{
+     background: rgba(0, 148, 148, 0.527);
+}
