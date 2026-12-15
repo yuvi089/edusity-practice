@@ -1,4 +1,4 @@
-div{
+.hero{
     background-image: url('../../../assets/hero.png');
     background-size: cover;
 }
