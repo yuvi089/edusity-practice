@@ -1,4 +1,7 @@
-.hero{
+.hero {
+    width: 100%;
+    min-height: 90vh;
     background-image: url('../../../assets/hero.png');
     background-size: cover;
+    background-position: center;
 }
