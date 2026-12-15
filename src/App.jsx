@@ -14,12 +14,12 @@ function App() {
     <div>
     <Nav />
     <Routes className='container'>
-      <Route route='/' element={<Home/>}>Home</Route>
-      <Route route='/program' element={<Program/>}>Program</Route>
-      <Route route='/about' element={<About/>}>About Us</Route>
-      <Route route='/campus' element={<Campus/>}>Campus</Route>
-      <Route route='/testimonials' element={<Testmonials/>}>Testmonials</Route>
-      <Route route='/contact' element={<Contact/>}>Contact</Route>
+      <Route path='/' element={<Home/>}>Home</Route>
+      <Route path='/program' element={<Program/>}>Program</Route>
+      <Route path='/about' element={<About/>}>About Us</Route>
+      <Route path='/campus' element={<Campus/>}>Campus</Route>
+      <Route path='/testimonials' element={<Testmonials/>}>Testmonials</Route>
+      <Route path='/contact' element={<Contact/>}>Contact</Route>
     </Routes>
     </div>
   )
