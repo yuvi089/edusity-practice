@@ -9,11 +9,11 @@ const Nav = () => {
       <div>
       <ul>
         <li><NavLink to='/'>Home</NavLink></li>
-        <li><NavLink to='/program'>Servives</NavLink></li>
-        <li><NavLink to='/campus'>Campus</NavLink></li>
+        <li><NavLink to='/Services'>Services</NavLink></li>
         <li><NavLink to='/Works'>Works</NavLink></li>
         <li><NavLink to='/testimonials'>Testmonials</NavLink></li>
-        <li className='btn'><Link to='/contact'>Contact</Link></li>
+        <li><NavLink to='/campus'>About us</NavLink></li>
+        <li className='btn'><Link to='/contact'>Contact Us</Link></li>
       </ul>
       </div>
     </nav>

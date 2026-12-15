@@ -29,6 +29,7 @@ nav ul li a{
     border-radius: 10px;
     color: var(--on-ink);
     transition: background 0.2s ease, color 0.2s ease;
+    margin: 5px;
 }
 
 /* current page */
